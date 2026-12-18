@@ -1511,6 +1511,17 @@
 "pixelRatio": 1,
 "width": 20,
 "x": 240,
+"y": 440},
+    "pedestrian_pattern": {
+"height": 20,
+"pixelRatio": 1,
+"width": 20,
+"x": 260,
+"y": 440},
+    "highway_pattern": {
+"height": 20,
+"pixelRatio": 1,
+"width": 20,
+"x": 280,
 "y": 440}
-
 }
