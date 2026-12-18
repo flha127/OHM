@@ -1173,6 +1173,12 @@
 "width": 20,
 "x": 380,
 "y": 320},
+  "friture": {
+"height": 20,
+"pixelRatio": 1,
+"width": 20,
+"x": 400,
+"y": 320},
 
 	"nightclub": {
 "height": 20,
@@ -1397,7 +1403,7 @@
 "width": 20,
 "x": 280,
 "y": 400},
-    "EMPTY_STRING": {
+    "elevator": {
 "height": 20,
 "pixelRatio": 1,
 "width": 20,

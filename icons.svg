@@ -27,9 +27,9 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
      showgrid="false"
-     inkscape:zoom="3.1339982"
-     inkscape:cx="195.91587"
-     inkscape:cy="419.91089"
+     inkscape:zoom="4.4321428"
+     inkscape:cx="296.47059"
+     inkscape:cy="409.28285"
      inkscape:window-width="1920"
      inkscape:window-height="956"
      inkscape:window-x="-12"
@@ -13073,5 +13073,41 @@
          y="-23.700191"
          transform="scale(-1)" />
     </g>
+    <g
+       id="g7691">
+      <rect
+         width="5.2916665"
+         height="5.2916665"
+         x="105.83329"
+         y="84.666649"
+         id="canvas-6-3"
+         style="visibility:hidden;fill:none;stroke:none;stroke-width:0.264583" />
+      <path
+         id="rect2284"
+         style="fill:#c77400;fill-opacity:1;stroke-width:0.127702"
+         d="m 106.36246,85.724982 h 4.23333 l -2.11667,4.233333 z"
+         sodipodi:nodetypes="cccc" />
+      <path
+         id="rect2284-4"
+         style="fill:#a25e00;fill-opacity:1;stroke-width:0.0638507"
+         d="m 106.36246,85.724982 h 4.23333 l -2.11666,-1.058333 z"
+         sodipodi:nodetypes="cccc" />
+      <path
+         id="rect2284-4-2"
+         style="fill:#9d5b00;fill-opacity:1;stroke-width:0.0451493"
+         d="m 106.36246,85.724982 h 4.23333 l -2.11666,0.529167 z"
+         sodipodi:nodetypes="cccc" />
+    </g>
+    <rect
+       width="5.2916665"
+       height="5.2916665"
+       x="79.675598"
+       y="106.06145"
+       id="canvas-41"
+       style="visibility:hidden;fill:none;stroke:none;stroke-width:0.440973" />
+    <path
+       id="path3339"
+       style="fill:#0092da;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.440973px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 82.90274,105.83333 v 0.44097 h 0.88194 v 4.40972 h -0.76909 l -0.0119,0.44098 h 1.66297 v -5.29167 z m -2.20486,3.0868 1.32291,2.20487 1.32292,-2.20487 h -0.88194 v -0.88194 h 0.88194 l -1.32292,-2.20486 -1.32291,2.20486 h 0.88194 v 0.88194 z m 0.25653,2.20487 0.0179,-0.44098 h -0.7154 v -4.40972 h 0.88195 v -0.44097 h -1.76389 v 5.29167 z" />
   </g>
 </svg>
