@@ -1541,5 +1541,17 @@
 "pixelRatio": 1,
 "width": 20,
 "x": 320,
+"y": 440},
+    "forest_pattern": {
+"height": 20,
+"pixelRatio": 1,
+"width": 20,
+"x": 340,
+"y": 440},
+    "cemetery_pattern": {
+"height": 20,
+"pixelRatio": 1,
+"width": 20,
+"x": 360,
 "y": 440}
 }
