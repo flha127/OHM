@@ -1529,12 +1529,17 @@
 "pixelRatio": 1,
 "width": 20,
 "x": 280,
-"y": 440}
-,
+"y": 440},
     "traffic_island_pattern": {
 "height": 20,
 "pixelRatio": 1,
 "width": 20,
 "x": 300,
+"y": 440},
+    "school_pattern": {
+"height": 20,
+"pixelRatio": 1,
+"width": 20,
+"x": 320,
 "y": 440}
 }
