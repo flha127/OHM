@@ -9,7 +9,7 @@
    id="svg5"
    inkscape:version="1.2.2 (732a01da63, 2022-12-09)"
    sodipodi:docname="icons.svg"
-   inkscape:export-filename="icons@2x.png"
+   inkscape:export-filename="icons.png"
    inkscape:export-xdpi="96"
    inkscape:export-ydpi="96"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
@@ -27,9 +27,9 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
      showgrid="false"
-     inkscape:zoom="2.2160714"
-     inkscape:cx="196.29331"
-     inkscape:cy="398.45286"
+     inkscape:zoom="4.4321428"
+     inkscape:cx="254.95568"
+     inkscape:cy="436.80903"
      inkscape:window-width="1920"
      inkscape:window-height="956"
      inkscape:window-x="-12"
@@ -11834,7 +11834,7 @@
        d="m 58.208303,116.41665 v 0.18706 l 0.09457,-0.0946 0.0925,-0.0925 z m 5.104598,0 -5.104597,5.10511 v 0.18604 l 9.99e-4,5.1e-4 h 0.18707 l 5.103563,-5.10563 v -0.18603 z m 0.187069,5.10408 -0.09405,0.0941 -0.09353,0.0935 h 0.187585 z" />
     <path
        id="rect238-8-4-8-5-4-7-74-25-7-9-8-9-7"
-       style="fill:#b8c151;fill-opacity:1;stroke-width:0.133685"
+       style="fill:#a9b43e;fill-opacity:1;stroke-width:0.133685"
        d="m 84.666645,116.41665 v 0.18706 l 0.09457,-0.0946 0.0925,-0.0925 z m 5.104598,0 -5.104597,5.10511 v 0.18604 l 9.99e-4,5.1e-4 h 0.18707 l 5.103563,-5.10563 v -0.18603 z m 0.187069,5.10408 -0.09405,0.0941 -0.09353,0.0935 h 0.187585 z" />
     <path
        id="rect238-8-4-8-5-4-7-74-25-7-9-8-9-9"
